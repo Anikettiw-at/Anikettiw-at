@@ -11,7 +11,7 @@
 - 📫 Email: [pt5602238@gmail.com](mailto:pt5602238@gmail.com)  
 - 🔭 Currently building MERN projects with AI integration  
 - 🌱 Learning: **Next.js**, **TypeScript**, **GenAI**  
-- ⚡ Fun fact: My day runs on **code**, **curiosity**, and **Chai** ☕
+
 
 ---
 
