@@ -7,7 +7,6 @@
 
 - 🎓 Final-year **B.Tech CSE (AI)** at **IET Lucknow** — CGPA 8.5, graduating June 2027
 - 💼 Ex **AI Intern @ EcoSave Home Solutions** (US, remote) — built their AI voice calling platform end to end
-- 🧪 **AI Model Evaluator @ Outlier** (freelance) — LLM &amp; speech-to-speech evaluation, RLHF rationales
 - 🌍 Based in **Lucknow, India** (IST)
 - 💻 Portfolio: **[portfoli2026.vercel.app](https://portfoli2026.vercel.app/)**
 - 📫 **pt5602238@gmail.com**
@@ -21,7 +20,7 @@
   <img src="https://skillicons.dev/icons?i=cpp,ts,js,python,react,nextjs,nodejs,express,tailwind,postgres,mongodb,redis,supabase,git,github,vercel,postman,c" />
 </p>
 
-**AI &amp; Automation** — LLM integration (Gemini, OpenRouter), prompt engineering, LLM evaluation &amp; RLHF, conversational AI, AI voice agents (Vapi, ElevenLabs), workflow automation
+**AI &amp; Automation** — LLM integration (Gemini, OpenRouter), prompt engineering, conversational AI, AI voice agents (Vapi, ElevenLabs), workflow automation
 **Backend** — Node.js, Express, REST APIs, WebSockets, Socket.io, WebRTC, Telnyx, webhooks, JWT
 **Databases** — PostgreSQL, MongoDB, Redis, Supabase
 **Core** — DSA, OOP, DBMS, Computer Networks
